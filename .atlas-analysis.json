@@ -1,0 +1,79 @@
+{
+  "projectType": "saas",
+  "projectName": "S-mart",
+  "projectDescription": "S-mart is a full-stack online store platform built with Vue.js and Node.js/Express, featuring role-based access for customers, cashiers, sellers, and administrators.",
+  "theme": "almond",
+  "primaryColor": "#848484",
+  "lightColor": "#1f1f1f",
+  "darkColor": "#cdcdcd",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "environment-setup"]
+          },
+          {
+            "group": "Architecture",
+            "pages": ["architecture/overview", "architecture/tech-stack", "architecture/database"]
+          }
+        ]
+      },
+      {
+        "tab": "Features",
+        "groups": [
+          {
+            "group": "User Roles",
+            "pages": ["features/roles/overview", "features/roles/cliente", "features/roles/vendedor", "features/roles/cajero", "features/roles/administrador"]
+          },
+          {
+            "group": "Core Features",
+            "pages": ["features/store", "features/cart-checkout", "features/payments", "features/orders", "features/chat", "features/reports"]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Guide",
+        "groups": [
+          {
+            "group": "Frontend",
+            "pages": ["dev/frontend/structure", "dev/frontend/stores", "dev/frontend/composables", "dev/frontend/routing"]
+          },
+          {
+            "group": "Backend",
+            "pages": ["dev/backend/structure", "dev/backend/api"]
+          },
+          {
+            "group": "Configuration",
+            "pages": ["dev/configuration/supabase", "dev/configuration/env-variables"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Role-based access control (Cliente, Cajero, Vendedor, Administrador)",
+    "Product catalog with categories, discounts, and stock management",
+    "Shopping cart and multi-step checkout flow",
+    "Card payment processing with ticket/receipt generation",
+    "In-app chat between users",
+    "Sales reporting and analytics",
+    "Admin dashboard for users, products, and categories",
+    "Order tracking and shipment status",
+    "Supabase-powered authentication and real-time data"
+  ],
+  "publicApiSurface": [
+    "useAuthStore - Authentication and session management (login, logout, profile)",
+    "useProductStore - Product catalog fetch, stock management",
+    "useCartStore - Shopping cart state management",
+    "useNotificationStore - In-app notification management",
+    "usePaymentCheckout - Checkout flow and payment processing composable",
+    "useCreditCardFormatters - Card number/expiry input formatting",
+    "useTicketGenerator - PDF receipt generation",
+    "useChat - Real-time chat composable",
+    "useRole - Role-based UI access control composable",
+    "Vue Router routes: /tienda, /carrito, /pago-tarjeta, /vendedor, /admin, /cajero, /reportes, /perfil"
+  ]
+}
